@@ -1,0 +1,14 @@
+[
+  {"id":"term-1","question":"What is the lease term?","keywords":["36 calendar months","August 1, 2026"],"clause":"term","should_refuse":false},
+  {"id":"rent-1","question":"What is the monthly base rent?","keywords":["$4,500.00"],"clause":"rent","should_refuse":false},
+  {"id":"deposit-1","question":"How much is the security deposit?","keywords":["$9,000.00","two months"],"clause":"deposit","should_refuse":false},
+  {"id":"deposit-2","question":"When must the security deposit be paid?","keywords":["mutual execution"],"clause":"deposit","should_refuse":false},
+  {"id":"deposit-3","question":"Under what conditions is the security deposit refunded?","keywords":[],"clause":"deposit_refund","should_refuse":true},
+  {"id":"notice-1","question":"How much written notice is required for early termination?","keywords":["90 days"],"clause":"early_termination","should_refuse":false},
+  {"id":"term-2","question":"When can the tenant terminate early?","keywords":["twenty-fourth","24th"],"clause":"early_termination","should_refuse":false},
+  {"id":"term-3","question":"What fee applies to early termination?","keywords":["$13,500.00","three"],"clause":"early_termination","should_refuse":false},
+  {"id":"default-1","question":"When is non-payment a default?","keywords":["10 calendar days","written notice"],"clause":"default","should_refuse":false},
+  {"id":"escalation-1","question":"How much does rent increase each year?","keywords":[],"clause":"rent_escalation","should_refuse":true},
+  {"id":"scope-1","question":"Does the lease allow pets?","keywords":[],"clause":"pets","should_refuse":true},
+  {"id":"obligation-1","question":"Which utilities does the tenant pay?","keywords":["electricity","high-speed data"],"clause":"utilities","should_refuse":false}
+]

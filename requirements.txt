@@ -1,0 +1,15 @@
+# Existing application dependencies
+streamlit>=1.40
+pypdf>=5.0
+pydantic>=2.0
+pillow>=10.0
+httpx>=0.27
+
+# Lease RAG assignment
+langchain-core>=0.3
+langchain-community>=0.3
+langchain-ollama>=0.2
+langchain-chroma>=0.1
+chromadb>=0.5
+rank-bm25>=0.2
+langfuse>=2.50

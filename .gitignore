@@ -17,6 +17,10 @@ env/
 
 # Streamlit local state
 .streamlit/
+.rag_index/
+eval/last_results.json
+docs/langfuse_traces/*
+!docs/langfuse_traces/.gitkeep
 
 # OS specific files
 Thumbs.db

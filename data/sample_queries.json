@@ -1,0 +1,7 @@
+[
+  {"question":"What is the lease term?","expected":"36 calendar months","clause":"premises_term"},
+  {"question":"What is the monthly rent?","expected":"$4,500.00","clause":"rent"},
+  {"question":"How much is the security deposit?","expected":"$9,000.00","clause":"security_deposit"},
+  {"question":"When is rent due?","expected":"first (1st) day","clause":"rent"},
+  {"question":"What is the late fee?","expected":"5%","clause":"late_fee"}
+]
